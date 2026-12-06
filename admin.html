@@ -12,7 +12,7 @@
     <header class="topo">
       <div>
         <h1>Painel do Administrador</h1>
-        <p>Importação Online de .xlsx, Dias Trabalhados e Nomes por Login</p>
+        <p>Importação Online da produtividade</p>
       </div>
     </header>
 
@@ -20,7 +20,7 @@
       <h2>Acesso do Administrador</h2>
       <p class="subdescricao">Informe o PIN para importar planilhas e vincular nomes aos logins.</p>
       <form id="formPinAdmin" class="input-grupo">
-        <input type="password" id="inputPin" placeholder="PIN (padrão: 1234)" required />
+        <input type="password" id="inputPin" required />
         <button type="submit" class="btn-primario">Entrar</button>
       </form>
       <small id="erroPin" class="erro"></small>
@@ -31,9 +31,7 @@
         <div class="cabecalho-box">
           <div>
             <h2>Importar Planilha de Atividades (.xlsx)</h2>
-            <p class="subdescricao">
-              Salva na nuvem por data (sem duplicar o mesmo dia se reimportado) e contabiliza dias trabalhados por login.
-            </p>
+            
           </div>
           <button id="btnLimparTudo" class="btn-perigo" type="button">
             Limpar Dados da Nuvem
@@ -42,9 +40,7 @@
 
         <div class="importacao-box">
           <input type="file" id="inputArquivoXlsx" accept=".xlsx,.xls" />
-          <small class="dica-colunas">
-            Cód. 409 | Separa: Instalacao e Mudanca de Endereco | Serviços (4 itens): Retorno Credenciada, Mudanca de Pacote, Troca Terminal, Modernizacao | Ignora Apoio a outro tecnico.
-          </small>
+          
         </div>
 
         <p id="feedbackImportacao" class="sucesso"></p>
@@ -54,7 +50,7 @@
       <div class="box-branco">
         <h2>Nomes e Média por Login</h2>
         <p class="subdescricao">
-          Preencha o nome correspondente a cada login e salve no Supabase.
+          Preencha o nome correspondente a cada login.
         </p>
 
         <div class="tabela-wrapper">
